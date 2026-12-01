@@ -3,6 +3,8 @@ name: weekly-wheels
 # Builds every ITK release wheel from ITK main on GitHub-hosted runners and
 # keeps them as workflow artifacts; nothing is published (issue #126).
 on:
+  push:
+    branches: [weekly-wheels-gha-trial]
   schedule:
     - cron: "17 6 * * 0"
   workflow_dispatch:
